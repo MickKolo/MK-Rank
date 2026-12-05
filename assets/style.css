@@ -383,3 +383,7 @@ a.logo:hover .logo-mark{transform:rotate(-6deg) scale(1.05)}
 .story-layout{display:grid;gap:1.5rem}
 @media (min-width:960px){.story-layout{grid-template-columns:minmax(0,760px) 1fr;gap:3.5rem;align-items:center}.story-aside .pull-quote{margin:0;padding:2rem 1.75rem}.story-aside .pull-quote p{font-size:1.6rem}}
 .story-aside .pull-quote{margin:0}
+/* In-text links: navy text with an amber underline that fills to a soft highlight on hover. Still underlined, so links don't rely on colour alone */
+main .section :is(p,li,dd) a:not([class]){color:var(--navy);font-weight:600;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.22em;border-radius:3px;transition:background-color var(--t),text-decoration-color var(--t)}
+main .section :is(p,li,dd) a:not([class]):hover{background:var(--accent-soft);text-decoration-color:var(--navy)}
+main .section :is(p,li,dd) a:not([class]):focus-visible{outline:2px solid var(--navy);outline-offset:2px}
