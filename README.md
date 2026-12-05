@@ -6,9 +6,11 @@ Static site for MK Rank, local SEO for trades businesses in Dorset. Plain HTML a
 
 - Prices: SEO fix-up £200, local SEO setup £300, monthly retainer £150 per month, SEO-ready starter website £500, optional website care plan £60 per month, WordPress website on quote (schema prices are plain numbers: 200, 200, 150, 500, 60)
 - Schema `priceRange` on the home page: `£60–£500`
-- Phone: 07469 886043, linked as `tel:+447469886043`, schema `+447469886043`
-- Experience wording (approved): "5 years in digital marketing, specialising in SEO". Adapt naturally, e.g. "Five years in digital marketing, specialising in local SEO for trades". Never mention Mick's current role or employer, and never claim 5 years of SEO specifically
+- Phone: 07429 999673, linked as `tel:+447429999673`, schema `+447429999673`
+- Experience wording (approved): "5 years in digital marketing, specialising in SEO". Adapt naturally, e.g. "Five years in digital marketing, specialising in local SEO for trades". Never mention the owner's current role or employer, and never claim 5 years of SEO specifically
 - Site URL: `https://mk-rank.co.uk/` (canonicals, Open Graph, schema, sitemap.xml, robots.txt). The `CNAME` file at the repo root holds `mk-rank.co.uk`
+
+- Brand voice: MK Rank is presented as a company. Write in "we/us/our", never "I/me" or a personal name, and don't add personal photos. Customer-voice text (FAQ questions, quoted searches) stays in the first person. The `.profile-photo` CSS is kept in case a founder section is added back later
 
 ## Placeholders still to do
 
@@ -17,7 +19,7 @@ Each one sits inside an HTML comment, so visitors never see raw bracket text. Se
 | Placeholder | Where | What to do |
 |---|---|---|
 | `[CALENDLY_URL]` | contact/index.html | Uncomment the "Book a call online" block. All "Contact options" buttons already lead to the contact page |
-| `[LINKEDIN_URL]` | about/index.html | Uncomment the link and add `"sameAs"` to the Person schema |
+| `[LINKEDIN_URL]` | about/index.html | Add a link to an MK Rank company page and add it to `"sameAs"` in the business schema on the home page |
 | `[TESTIMONIALS]` | index.html | Add real reviews only |
 | `[NUMBER]` | services/local-seo-setup/ | Number of pages included in the setup |
 | `[TURNAROUND]` | services/seo-fix-up/ | Fix-up turnaround. Update the FAQ answer in both the visible text and the FAQPage JSON-LD |
