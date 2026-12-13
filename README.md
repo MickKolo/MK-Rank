@@ -1,6 +1,6 @@
 # MK Rank website
 
-Static site for MK Rank, local SEO for trades businesses in Dorset. Plain HTML and one CSS file, no build step. Hosted on GitHub Pages.
+Static site for MK Rank, local SEO for trades businesses on the South Coast of England (Southampton, Portsmouth, Brighton and Hove, and the towns around them). The site used to target Dorset and was rebranded in December 2026: don't add Dorset towns or Dorset-focused copy back. The old Bournemouth, Poole and Weymouth & Dorchester area URLs are kept as noindex redirect stubs pointing to /areas/. Plain HTML and one CSS file, no build step. Hosted on GitHub Pages.
 
 ## Filled in
 
