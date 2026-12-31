@@ -6,6 +6,7 @@ Static site for MK Rank, local SEO for trades businesses on the South Coast of E
 
 - Prices: SEO fix-up £200, local SEO setup £300, monthly retainer £150 per month, SEO-ready starter website £500, optional website care plan £60 per month, WordPress website on quote (schema prices are plain numbers: 200, 200, 150, 500, 60)
 - Schema `priceRange` on the home page: `£60–£500`
+- Logo for the business schema: `assets/logo.png` (512×512, rendered from `assets/favicon.svg`). `assets/apple-touch-icon.png` (180×180) is linked from every page head
 - Phone: 07429 999673, linked as `tel:+447429999673`, schema `+447429999673`
 - Experience wording (approved): "5 years in digital marketing, specialising in SEO". Adapt naturally, e.g. "Five years in digital marketing, specialising in local SEO for trades". Never mention the owner's current role or employer, and never claim 5 years of SEO specifically
 - Site URL: `https://mk-rank.co.uk/` (canonicals, Open Graph, schema, sitemap.xml, robots.txt). The `CNAME` file at the repo root holds `mk-rank.co.uk`
@@ -29,6 +30,8 @@ Each one sits inside an HTML comment, so visitors never see raw bracket text. Se
 Settings > Pages > Deploy from a branch > `main`, `/ (root)`. The site is served at **https://mk-rank.co.uk/** through the `CNAME` file. DNS is on Cloudflare: four GitHub Pages A records for `@` and a `www` CNAME to `mickkolo.github.io`, both set to DNS only (grey cloud). Tick "Enforce HTTPS" in Pages settings once GitHub has issued the certificate.
 
 Page and asset links are relative. Only `404.html` uses root-absolute links (`/...`), because GitHub serves it at any missing path.
+
+The home hero photo is only shown from 960px wide, so a `<source media="(max-width:959px)">` with a 1×1 placeholder stops phones downloading it. Keep that line if the photo is swapped.
 
 The switch from `https://mickkolo.github.io/MK-Rank/` to `https://mk-rank.co.uk/` is done: canonicals, Open Graph and Twitter tags, JSON-LD, sitemap.xml, robots.txt and the 404 links all use the new domain. The old github.io address redirects to the custom domain.
 
